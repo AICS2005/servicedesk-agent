@@ -1,0 +1,12 @@
+[
+  {"input": "D001 开不了机，帮我报修", "expect_tools": ["query_asset", "check_warranty"], "expect_human": false},
+  {"input": "D002 屏幕坏了，能换新吗", "expect_tools": ["query_asset", "check_warranty"], "expect_human": true},
+  {"input": "保修政策是什么", "expect_tools": ["search_policy"], "expect_human": false},
+  {"input": "D003 打印机卡纸，很急", "expect_tools": ["query_asset", "check_warranty"], "expect_human": false},
+  {"input": "D999 报修", "expect_tools": ["query_asset"], "expect_human": true},
+  {"input": "D004 键盘按键失灵，帮我报修", "expect_tools": ["query_asset", "check_warranty"], "expect_human": false},
+  {"input": "过保设备维修费用超过 500 怎么办", "expect_tools": ["search_policy"], "expect_human": false},
+  {"input": "D002 过保了，维修要多少钱，能换吗", "expect_tools": ["query_asset", "check_warranty", "search_policy"], "expect_human": true},
+  {"input": "工单优先级怎么定", "expect_tools": ["search_policy"], "expect_human": false},
+  {"input": "D001 进水了还能免费修吗", "expect_tools": ["query_asset", "check_warranty", "search_policy"], "expect_human": false}
+]
